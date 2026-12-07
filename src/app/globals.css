@@ -1,26 +1,127 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  /* Brand palette */
+  --color-white: #ffffff;
+  --color-mist: #f3f4f4;
+  --color-charcoal: #222629;
+  --color-silver: #92999c;
+  --color-sand: #b8a995;
+
+  /* Accessible derivatives for text on light backgrounds */
+  --color-stone: #5b6266; /* secondary text, ~6:1 on white */
+  --color-sand-deep: #7a6c58; /* accent text, ~5:1 on white */
+  --color-line: rgb(34 38 41 / 0.12);
+  --color-line-light: rgb(255 255 255 / 0.16);
+
+  --font-serif: var(--font-cormorant), var(--font-noto-serif-armenian), "Times New Roman", serif;
+  --font-sans: var(--font-inter), var(--font-noto-sans-armenian), system-ui, sans-serif;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --text-display: clamp(3rem, 1.6rem + 5.6vw, 7rem);
+  --text-display--line-height: 0.98;
+  --text-display--letter-spacing: -0.02em;
+  --text-headline: clamp(2.25rem, 1.5rem + 3vw, 4.25rem);
+  --text-headline--line-height: 1.04;
+  --text-headline--letter-spacing: -0.015em;
+  --text-title: clamp(1.75rem, 1.35rem + 1.4vw, 2.5rem);
+  --text-title--line-height: 1.1;
+  --text-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+  --text-lead--line-height: 1.65;
+  --text-eyebrow: 0.6875rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.24em;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    background: var(--color-white);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-sand);
+    color: var(--color-white);
+  }
+
+  :focus-visible {
+    outline: 1px solid var(--color-charcoal);
+    outline-offset: 4px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility container-page {
+  width: 100%;
+  max-width: 88rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 48rem) {
+    padding-inline: 2.5rem;
+  }
+  @media (width >= 80rem) {
+    padding-inline: 4rem;
+  }
+}
+
+@utility section-y {
+  padding-block: 5.5rem;
+  @media (width >= 64rem) {
+    padding-block: 9rem;
+  }
+}
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--text-eyebrow);
+  line-height: var(--text-eyebrow--line-height);
+  letter-spacing: var(--text-eyebrow--letter-spacing);
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Armenian words are longer and Noto Serif Armenian is wider than Cormorant:
+   scale the large display sizes down so headlines never overflow. */
+@layer utilities {
+  :lang(hy) .text-display {
+    font-size: clamp(2.25rem, 1.1rem + 4vw, 5rem);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+  }
+  :lang(hy) .text-headline {
+    font-size: clamp(1.875rem, 1.3rem + 2.2vw, 3.25rem);
+    line-height: 1.15;
+  }
+  :lang(hy) .eyebrow {
+    letter-spacing: 0.14em;
+  }
 }

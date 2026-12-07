@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dr. Surname — Plastic & Aesthetic Surgery (Yerevan)
 
-## Getting Started
+Multilingual (hy / ru / en) personal-brand website built with Next.js 16 (App Router),
+TypeScript, Tailwind CSS v4, Motion, next-intl, React Hook Form + Zod and Nodemailer.
 
-First, run the development server:
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local   # fill in contact details and SMTP credentials
+npm run dev                  # http://localhost:3000 → redirects to /hy
+npm run build && npm start   # production
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What is a placeholder (replace before launch)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Item | Where |
+| --- | --- |
+| Doctor name / wordmark `DR. SURNAME` | `src/lib/site.ts`, `messages/*.json` (`meta.siteName`), footer watermark in `src/components/layout/Footer.tsx` |
+| Portrait and procedure photos (Unsplash stock) | `src/lib/images.ts` — swap for files in `public/images/doctor` and `public/images/procedures` |
+| Before/after images (neutral SVG illustrations) | `src/lib/results.ts`, `public/images/results` — use only photographs published with written patient consent, then set `placeholder={false}` on `BeforeAfterSlider` |
+| Biography, education, experience, certifications, achievements | `messages/*.json` → `about`, and `src/app/[locale]/about/page.tsx` |
+| Prices (`null` = "to be confirmed") | `src/lib/procedures.ts` (`priceFrom`, `consultationPrice`) and remove the notice in `messages/*.json` → `prices.notice` |
+| Procedure details (preparation, recovery, risks) | `messages/*.json` → `procedures.detail.detailsText` |
+| Address and opening hours | `messages/*.json` → `contacts.address`, `contacts.hours` |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+All medical content must be reviewed and approved by the surgeon. Do not add treatment
+guarantees or clinical claims.
 
-## Learn More
+## Contact channels
 
-To learn more about Next.js, take a look at the following resources:
+Configured with environment variables (see `.env.example`):
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Email form** → `POST /api/consultation` validates with the shared Zod schema and sends via
+  Nodemailer using server-only `SMTP_*` variables. If SMTP is not configured the API returns
+  503 and the form tells the visitor honestly that online requests are unavailable.
+- **WhatsApp** → `https://wa.me/<NEXT_PUBLIC_WHATSAPP>?text=<localized message>`
+- **Telegram** → `https://t.me/<NEXT_PUBLIC_TELEGRAM>`
+- **Phone** → `tel:<NEXT_PUBLIC_PHONE>`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+A channel without a value is shown as "coming soon", never as a dead link.
 
-## Deploy on Vercel
+The API has a basic in-memory rate limit (per server instance) and a honeypot field.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+messages/{hy,ru,en}.json       translations (en.json types all keys)
+src/i18n/                      next-intl routing, request config, navigation
+src/proxy.ts                   locale routing (Next 16 "proxy", formerly middleware)
+src/app/[locale]/              pages: home, about, procedures, procedures/[slug], results, prices, contacts
+src/app/api/consultation/      email endpoint
+src/components/{layout,home,procedures,gallery,booking,ui}
+src/lib/                       site config, procedures, results, SEO helpers, Zod schema, mailer
+```

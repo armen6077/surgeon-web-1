@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "siteName": "Dr. Surname — Plastic & Aesthetic Surgery, Yerevan",
+    "home": {
+      "title": "Plastic & Aesthetic Surgeon in Yerevan, Armenia",
+      "description": "Personal consultations in facial plastic surgery in Yerevan: blepharoplasty, rhinoplasty and otoplasty. Book a consultation with Dr. Surname."
+    },
+    "about": {
+      "title": "About the Surgeon",
+      "description": "Biography, education and professional background of Dr. Surname, plastic surgeon in Yerevan, Armenia."
+    },
+    "procedures": {
+      "title": "Procedures",
+      "description": "Blepharoplasty, rhinoplasty and otoplasty consultations in Yerevan. Learn about each procedure and book a personal consultation."
+    },
+    "results": {
+      "title": "Before & After",
+      "description": "Before and after gallery for blepharoplasty, rhinoplasty and otoplasty. Currently showing illustrative placeholders only."
+    },
+    "prices": {
+      "title": "Prices",
+      "description": "Starting prices for plastic surgery procedures in Yerevan. Final cost is defined individually after consultation."
+    },
+    "contacts": {
+      "title": "Contacts & Consultation",
+      "description": "Book a consultation with Dr. Surname in Yerevan by form, phone, WhatsApp or Telegram."
+    },
+    "notFound": {
+      "title": "Page not found"
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "procedures": "Procedures",
+    "results": "Before & After",
+    "prices": "Prices",
+    "contacts": "Contacts",
+    "consultation": "Book a Consultation",
+    "consultationShort": "Consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "language": "Language",
+    "skipToContent": "Skip to content",
+    "tagline": "Plastic surgeon · Yerevan"
+  },
+  "languages": {
+    "hy": "Հայերեն",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "placeholder": "Placeholder",
+    "placeholderPhoto": "Placeholder photo",
+    "placeholderText": "Placeholder — to be provided by the surgeon",
+    "notPatientResult": "Illustrative placeholder — not a patient result",
+    "viewAll": "View all",
+    "backToProcedures": "All procedures",
+    "amd": "AMD"
+  },
+  "hero": {
+    "label": "Plastic & Aesthetic Surgery",
+    "titleLine1": "Confidence",
+    "titleLine2": "begins with you.",
+    "description": "A personal approach to facial plastic surgery in Yerevan. Every plan begins with an unhurried consultation, an honest conversation and a careful assessment of what is right for you.",
+    "primaryCta": "Book a Consultation",
+    "secondaryCta": "Explore Procedures",
+    "portraitAlt": "Portrait of the surgeon (placeholder photo)",
+    "location": "Yerevan, Armenia",
+    "languagesNote": "Consultations in Armenian, Russian and English",
+    "scroll": "Scroll"
+  },
+  "home": {
+    "approach": {
+      "label": "Approach",
+      "statement": "Natural proportions, honest recommendations and a plan built around one person — you.",
+      "text": "The consultation is the most important step. It is where your goals are discussed, options are explained and every question is answered before any decision is made."
+    },
+    "procedures": {
+      "label": "Procedures",
+      "title": "Focused on the face",
+      "text": "Three procedures, each discussed in detail during a personal consultation."
+    },
+    "results": {
+      "label": "Before & After",
+      "title": "Results, shown with care",
+      "text": "The gallery will feature photographs shared with the written consent of patients. Until then, the examples below are clearly marked illustrative placeholders.",
+      "cta": "Open the gallery"
+    },
+    "about": {
+      "label": "The Surgeon",
+      "title": "A personal practice",
+      "text": "The surgeon's biography, education and professional background will be published here once provided.",
+      "cta": "About the surgeon"
+    },
+    "process": {
+      "label": "How it works",
+      "title": "From first question to follow-up",
+      "s1": {
+        "title": "Consultation",
+        "text": "A private conversation about your goals, expectations and questions."
+      },
+      "s2": {
+        "title": "Assessment",
+        "text": "An individual assessment to understand which options may suit you."
+      },
+      "s3": {
+        "title": "Your plan",
+        "text": "A clear, personal plan with all details explained before you decide."
+      },
+      "s4": {
+        "title": "Follow-up",
+        "text": "Ongoing contact and follow-up visits as agreed with the surgeon."
+      }
+    },
+    "cta": {
+      "title": "Begin with a conversation",
+      "text": "Book a consultation by form, phone, WhatsApp or Telegram.",
+      "button": "Book a Consultation"
+    }
+  },
+  "procedures": {
+    "pageLabel": "Procedures",
+    "pageTitle": "Procedures",
+    "pageIntro": "Each procedure is discussed individually. The information below is a general introduction; suitability, details and recovery are explained personally during consultation.",
+    "imageAlt": "{name} — placeholder editorial photo",
+    "items": {
+      "blepharoplasty": {
+        "name": "Blepharoplasty",
+        "subtitle": "Eyelid surgery",
+        "short": "Surgery of the upper and/or lower eyelids, discussed individually during consultation.",
+        "intro": "Blepharoplasty is surgery of the upper and/or lower eyelids. Whether it is appropriate, and which approach may be considered, is determined only after a personal consultation and examination."
+      },
+      "rhinoplasty": {
+        "name": "Rhinoplasty",
+        "subtitle": "Nose surgery",
+        "short": "Surgery to change the shape of the nose, planned around your facial features.",
+        "intro": "Rhinoplasty is surgery to change the shape of the nose. Goals, possibilities and limitations are discussed in detail during a personal consultation and examination."
+      },
+      "otoplasty": {
+        "name": "Otoplasty",
+        "subtitle": "Ear surgery",
+        "short": "Surgery to change the shape or position of the ears, discussed in a personal consultation.",
+        "intro": "Otoplasty is surgery to change the shape or position of the ears. Suitability and details are explained individually during a personal consultation and examination."
+      }
+    },
+    "detail": {
+      "overview": "Overview",
+      "consultationTitle": "The consultation",
+      "consultationText": "During the consultation the surgeon will listen to your goals, carry out an examination and explain the options, their limitations and possible risks, so that you can make an informed decision.",
+      "detailsTitle": "Procedure details",
+      "detailsText": "Detailed information about preparation, the procedure, anaesthesia, recovery and possible risks will be published here after review by the surgeon.",
+      "questionsTitle": "Questions to ask",
+      "q1": "Is this procedure suitable for me?",
+      "q2": "What can and cannot be changed?",
+      "q3": "How should I prepare?",
+      "q4": "What does recovery involve?",
+      "disclaimer": "This page is for general information only and is not medical advice. Individual results vary.",
+      "ctaTitle": "Discuss {name} in person",
+      "ctaText": "The right decision starts with an honest consultation.",
+      "others": "Other procedures",
+      "resultsLink": "See before & after"
+    }
+  },
+  "results": {
+    "pageLabel": "Before & After",
+    "pageTitle": "Before & After",
+    "pageIntro": "Photographs will be published only with the written consent of patients. All images currently shown are illustrative placeholders and are not patient results.",
+    "filterLabel": "Filter by procedure",
+    "all": "All",
+    "caseLabel": "Case {id}",
+    "before": "Before",
+    "after": "After",
+    "sliderLabel": "Before and after comparison, {name}",
+    "sliderHint": "Drag or use arrow keys to compare",
+    "beforeAlt": "Illustrative placeholder, before — {name}",
+    "afterAlt": "Illustrative placeholder, after — {name}",
+    "disclaimer": "Results vary from person to person. Images do not guarantee a similar outcome.",
+    "empty": "No cases in this category yet."
+  },
+  "about": {
+    "pageLabel": "The Surgeon",
+    "pageTitle": "About the Surgeon",
+    "portraitAlt": "Portrait of the surgeon (placeholder photo)",
+    "bioTitle": "Biography",
+    "bio1": "This section will contain the surgeon's biography, written in their own words. It will describe their path into plastic surgery and their personal philosophy of care.",
+    "bio2": "All information on this page will be published only after it has been provided and approved by the surgeon.",
+    "educationTitle": "Education",
+    "experienceTitle": "Professional experience",
+    "certificationsTitle": "Certifications & memberships",
+    "achievementsTitle": "Professional achievements",
+    "entryPlaceholder": "To be provided",
+    "yearPlaceholder": "Year",
+    "quote": "“A personal quote from the surgeon will appear here.”"
+  },
+  "prices": {
+    "pageLabel": "Prices",
+    "pageTitle": "Prices",
+    "pageIntro": "Starting prices are shown as a guide. The final cost is defined individually after consultation and examination.",
+    "notice": "Prices have not yet been confirmed. Placeholder values are shown until the surgeon approves the price list.",
+    "procedure": "Procedure",
+    "from": "From",
+    "fromValue": "From {price} AMD",
+    "toBeConfirmed": "To be confirmed",
+    "consultation": "Consultation",
+    "consultationNote": "Personal consultation with the surgeon",
+    "cta": "Book a Consultation",
+    "footnote": "Prices are in Armenian dram (AMD) and are not a public offer."
+  },
+  "contacts": {
+    "pageLabel": "Contacts",
+    "pageTitle": "Book a Consultation",
+    "pageIntro": "Choose the way that is most convenient for you. Send the form and the clinic will contact you, or reach out directly.",
+    "optionsTitle": "Contact directly",
+    "formTitle": "Consultation request",
+    "formIntro": "Fields marked with * are required.",
+    "addressTitle": "Address",
+    "address": "Yerevan, Armenia — exact address to be provided",
+    "hoursTitle": "Hours",
+    "hours": "By appointment — schedule to be provided",
+    "notConfigured": "Contact details will be added soon",
+    "whatsappMessage": "Hello! I would like to book a consultation.",
+    "channels": {
+      "email": {
+        "title": "Email",
+        "text": "Send a request through the form",
+        "action": "Write a request"
+      },
+      "whatsapp": {
+        "title": "WhatsApp",
+        "text": "Chat with a prefilled message",
+        "action": "Open WhatsApp"
+      },
+      "telegram": {
+        "title": "Telegram",
+        "text": "Message on Telegram",
+        "action": "Open Telegram"
+      },
+      "phone": {
+        "title": "Phone",
+        "text": "Call the clinic directly",
+        "action": "Call now"
+      }
+    }
+  },
+  "form": {
+    "name": "Full name",
+    "namePlaceholder": "Your name",
+    "phone": "Phone number",
+    "phonePlaceholder": "+374 …",
+    "email": "Email",
+    "emailPlaceholder": "name@example.com",
+    "emailHint": "Required if you prefer to be contacted by email",
+    "procedure": "Preferred procedure",
+    "procedurePlaceholder": "Select a procedure",
+    "procedureOther": "Other / not sure yet",
+    "contactMethod": "Preferred contact method",
+    "methods": {
+      "phone": "Phone call",
+      "whatsapp": "WhatsApp",
+      "telegram": "Telegram",
+      "email": "Email"
+    },
+    "message": "Message",
+    "messagePlaceholder": "Tell us briefly what you would like to discuss (optional)",
+    "required": "required",
+    "privacy": "Your information is used only to respond to your request.",
+    "submit": "Send request",
+    "submitting": "Sending…",
+    "successTitle": "Thank you — your request has been sent.",
+    "successText": "The clinic will contact you using your preferred method.",
+    "sendAnother": "Send another request",
+    "errorTitle": "Your request could not be sent.",
+    "errorText": "Please try again or contact the clinic directly using one of the options on this page.",
+    "errorNotConfigured": "Online requests are not available yet. Please contact the clinic directly.",
+    "errorRateLimited": "Too many requests. Please wait a few minutes and try again.",
+    "errors": {
+      "nameRequired": "Please enter your full name.",
+      "nameTooLong": "The name is too long.",
+      "phoneRequired": "Please enter your phone number.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "emailRequired": "Please enter your email to be contacted by email.",
+      "emailInvalid": "Please enter a valid email address.",
+      "procedureRequired": "Please select a procedure.",
+      "contactMethodRequired": "Please choose a contact method.",
+      "messageTooLong": "The message is too long (2000 characters max)."
+    }
+  },
+  "footer": {
+    "description": "Plastic & aesthetic surgery in Yerevan, Armenia.",
+    "navigation": "Navigation",
+    "contact": "Contact",
+    "disclaimer": "Information on this website is general and does not replace a medical consultation. Individual results vary.",
+    "placeholderNote": "Photos, prices and biographical details on this site are placeholders until confirmed.",
+    "rights": "All rights reserved."
+  },
+  "notFound": {
+    "label": "404",
+    "title": "This page could not be found",
+    "text": "The page may have moved or no longer exists.",
+    "cta": "Back to home"
+  }
+}

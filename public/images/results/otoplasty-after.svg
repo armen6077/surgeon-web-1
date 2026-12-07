@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Illustrative placeholder">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="42%" r="75%">
+      <stop offset="0" stop-color="#F4F1EC"/>
+      <stop offset="1" stop-color="#E3DCD2"/>
+    </radialGradient>
+    <pattern id="p" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.6" fill="#222629" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="1000" fill="url(#g)"/>
+  <rect width="800" height="1000" fill="url(#p)"/>
+  <g fill="none" stroke="#222629" stroke-opacity="0.38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M420 220 C 560 200, 640 320, 610 450 C 590 540, 520 560, 500 640 C 480 720, 430 790, 360 770 C 310 755, 300 700, 330 670"/>
+    <path d="M440 290 C 540 280, 580 360, 560 440 C 545 500, 490 510, 470 560"/>
+    <path d="M470 560 C 455 600, 420 610, 400 590 C 380 565, 400 530, 430 530 C 455 530, 470 545, 470 560"/>
+    <path d="M440 360 C 490 360, 510 410, 490 450" stroke-opacity="0.25"/>
+  </g>
+  <text x="400" y="930" text-anchor="middle" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#222629" fill-opacity="0.35">ILLUSTRATION · PLACEHOLDER</text>
+</svg>
