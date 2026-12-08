@@ -102,12 +102,12 @@ export function Hero() {
         {/* Portrait */}
         <div className="relative lg:col-span-5">
           <div aria-hidden className="absolute inset-0 hidden bg-mist lg:block" />
-          <div className="container-page relative pb-20 lg:flex lg:h-full lg:items-end lg:px-12 lg:pt-32 lg:pb-16 xl:px-16">
-            <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-              {/* Offset hairline frame */}
+          <div className="container-page relative pb-20 lg:flex lg:h-full lg:items-center lg:justify-center lg:px-12 lg:pt-32 lg:pb-16 xl:px-16">
+            <div className="relative mx-auto w-full max-w-sm lg:max-w-[31rem] xl:max-w-[31rem]">
+              {/* Offset hairline frame — same box as the photo, shifted up-right */}
               <motion.div
                 aria-hidden
-                className="absolute -inset-0 translate-x-4 -translate-y-4 border border-sand md:translate-x-6 md:-translate-y-6"
+                className="pointer-events-none absolute inset-0 translate-x-4 -translate-y-4 border border-sand md:translate-x-6 md:-translate-y-6"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ duration: 1.2, delay: 1.1, ease: easeEditorial }}
@@ -132,7 +132,7 @@ export function Hero() {
                     preload
                     fetchPriority="high"
                     quality={85}
-                    sizes="(min-width: 1024px) 40vw, (min-width: 768px) 28rem, 100vw"
+                    sizes="(min-width: 1280px) 26rem, (min-width: 640px) 24rem, 100vw"
                     className="object-cover object-[50%_25%] grayscale-[35%]"
                   />
                 </motion.div>

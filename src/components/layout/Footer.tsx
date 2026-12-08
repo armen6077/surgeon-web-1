@@ -60,11 +60,6 @@ export function Footer() {
           </div>
         </div>
 
-        <div aria-hidden className="mt-20 select-none overflow-hidden">
-          <p className="font-serif text-[clamp(3.5rem,13vw,12rem)] leading-[0.85] tracking-[0.04em] text-white/[0.06]">
-            DR. SURNAME
-          </p>
-        </div>
 
         <div className="mt-8 grid gap-6 border-t border-line-light pt-8 text-[0.8125rem] text-white/60 md:grid-cols-12">
           <p className="md:col-span-6">{t("footer.disclaimer")}</p>

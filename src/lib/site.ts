@@ -4,8 +4,8 @@
  * a link, so the site never shows a dead button.
  */
 export const siteConfig = {
-  name: "Dr. Surname",
-  wordmark: "DR. SURNAME",
+  name: "Dr. Sahakyan",
+  wordmark: "DR. Hovhannes Sahakyan",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   city: "Yerevan",
   country: "AM",

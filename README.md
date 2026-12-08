@@ -1,4 +1,4 @@
-# Dr. Surname — Plastic & Aesthetic Surgery (Yerevan)
+# Dr. Sahakyan — Plastic & Aesthetic Surgery (Yerevan)
 
 Multilingual (hy / ru / en) personal-brand website built with Next.js 16 (App Router),
 TypeScript, Tailwind CSS v4, Motion, next-intl, React Hook Form + Zod and Nodemailer.

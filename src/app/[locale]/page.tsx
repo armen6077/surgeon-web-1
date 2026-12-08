@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: t("home.description"),
       siteName: t("siteName"),
     }),
-    title: { absolute: `${t("home.title")} · Dr. Surname` },
+    title: { absolute: `${t("home.title")} · Dr. Sahakyan` },
   };
 }
 
